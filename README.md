@@ -18,6 +18,10 @@
 
 <br><br>
 
+<a href="https://flashcards-alpha-lemon.vercel.app"><img src="https://img.shields.io/badge/▶_바로_써보기-flashcards--alpha--lemon.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel에서 바로 써보기"></a>
+
+<br><br>
+
 **설치도, 서버도, 인터넷도 필요 없어요.**<br>
 `index.html` 하나를 더블클릭하면 바로 시작합니다.
 
@@ -109,6 +113,10 @@
 <br>
 
 ## 🚀 시작하기
+
+**🌐 웹에서 바로:** https://flashcards-alpha-lemon.vercel.app
+
+**💻 내 컴퓨터에서:**
 
 ```bash
 # 1. 저장소 받기
